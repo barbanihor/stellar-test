@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stellar Soft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/styles.scss" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <nav class="header__nav">
+          <button class="header__menu-btn" aria-label="Open menu">
+            <img
+              src="./public/img/header/burger.svg"
+              alt="Burger icon"
+              class="header__menu-img"
+            />
+          </button>
+
+          <a href="/" class="header__logo-link">
+            <img
+              class="header__logo"
+              src="./public/img/header/logo.svg"
+              alt="Logo Stellar Soft"
+            />
+          </a>
+
+          <ul class="header__menu">
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">New & Featured</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Men</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Women</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Kids</a>
+            </li>
+          </ul>
+
+          <button class="header__shop-btn" aria-label="Open shop">
+            <img
+              class="header__shop-img"
+              src="./public/img/header/shop.svg"
+              alt="Shop img"
+            />
+          </button>
+        </nav>
+      </header>
+
+      <main class="main">
+        <section class="hero main__hero">
+          <div class="hero__swiper swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide swiper-slide--slide-1"></div>
+              <div class="swiper-slide swiper-slide--slide-2"></div>
+              <div class="swiper-slide swiper-slide--slide-3"></div>
+            </div>
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+            <div class="swiper-pagination"></div>
+          </div>
+
+          <div class="hero__content">
+            <h1 class="hero__title">More than just shoes — it's a part of your story.</h1>
+            <p class="hero__subtitle">
+              Original sneakers from Nike and other top brands that make every step <br />
+              feel special.
+            </p>
+            <button class="hero__button">Shop the Collection</button>
+          </div>
+        </section>
+
+        <section id="collection" class="main__featured-collection featured-collection">
+          <h2 class="section-title">Featured Collection</h2>
+          <div class="featured-collection__card-container">
+            <article class="product-card">
+              <img
+                src="./public/img/features/streakfly1.webp"
+                alt="Nike Streakfly 2"
+                class="product-card__image"
+              />
+              <div class="product-card__info">
+                <h3 class="product-card__name">Nike Streakfly 2</h3>
+                <p class="product-card__price">$300.00</p>
+              </div>
+            </article>
+            <article class="product-card">
+              <img
+                src="./public/img/features/pegasus2.webp"
+                alt="Nike Pegasus Premium"
+                class="product-card__image"
+              />
+              <div class="product-card__info">
+                <h3 class="product-card__name">Nike Pegasus Premium</h3>
+                <p class="product-card__price">$350.00</p>
+              </div>
+            </article>
+            <article class="product-card">
+              <img
+                src="./public/img/features/pegasus3.webp"
+                alt="Nike Pegasus 41"
+                class="product-card__image"
+              />
+              <div class="product-card__info">
+                <h3 class="product-card__name">Nike Pegasus 41</h3>
+                <p class="product-card__price">$280.00</p>
+              </div>
+            </article>
+            <article class="product-card">
+              <img
+                src="./public/img/features/revolution4.webp"
+                alt="Nike Revolution 7"
+                class="product-card__image"
+              />
+              <div class="product-card__info">
+                <h3 class="product-card__name">Nike Revolution 7</h3>
+                <p class="product-card__price">$440.00</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="faq main__faq">
+          <div class="faq__container">
+            <h2 class="faq__title">Frequently asked questions</h2>
+            <p class="faq__subtitle">
+              Answers to our most frequently asked questions are just one click away.
+            </p>
+            <div class="faq__list">
+              <details class="faq__item">
+                <summary class="faq__question">
+                  What are Nike's delivery options?
+                  <div class="faq__toggle"></div>
+                </summary>
+                <p class="faq__answer">
+                  Nike offers standard, express, and same-day delivery options depending
+                  on your location.
+                </p>
+              </details>
+
+              <details class="faq__item">
+                <summary class="faq__question">
+                  What is Nike's returns policy?
+                  <div class="faq__toggle"></div>
+                </summary>
+                <p class="faq__answer">
+                  When you shop Nike online, either in the Nike App or on Nike.com, you
+                  can return items that are unworn and unwashed and still have their
+                  product tags attached within 30 days of purchase (some exceptions
+                  apply). That includes custom Nike By You sneakers.
+                </p>
+              </details>
+
+              <details class="faq__item">
+                <summary class="faq__question">
+                  Where is my Nike order?
+                  <div class="faq__toggle"></div>
+                </summary>
+                <p class="faq__answer">
+                  You can track your Nike order using the tracking link sent to your email
+                  or by logging into your Nike account and checking your order status.
+                </p>
+              </details>
+
+              <details class="faq__item">
+                <summary class="faq__question">
+                  How do I find the right size and fit?
+                  <div class="faq__toggle"></div>
+                </summary>
+                <p class="faq__answer">
+                  Check Nike’s size guide on their website to find your ideal shoe size
+                  and fit.
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section class="product-grid main__product-grid">
+          <div class="product-grid__container">
+            <article class="product-gallery">
+              <div class="product-gallery__main">
+                <div class="product-gallery__badge">
+                  <img
+                    src="./public/img/product-grid/rated-star.svg"
+                    alt="star"
+                    class="product-gallery__badge-icon"
+                  />
+                  <div class="product-gallery__badge-text">Highly rated</div>
+                </div>
+                <img
+                  src="./public/img/product-grid/white-sneaker/white-1.webp"
+                  alt="Main product image"
+                  class="product-gallery__main-image"
+                />
+              </div>
+              <div class="product-gallery__thumbnails">
+                <div class="product-gallery__thumbnail">
+                  <img
+                    src="./public/img/product-grid/white-sneaker/white-1.webp"
+                    alt="thumbnail 1"
+                    class="product-gallery__thumbnail-img"
+                  />
+                </div>
+                <div class="product-gallery__thumbnail">
+                  <img
+                    src="./public/img/product-grid/white-sneaker/white-2.webp"
+                    alt="thumbnail 2"
+                    class="product-gallery__thumbnail-img"
+                  />
+                </div>
+                <div class="product-gallery__thumbnail">
+                  <img
+                    src="./public/img/product-grid/white-sneaker/white-3.webp"
+                    alt="thumbnail 3"
+                    class="product-gallery__thumbnail-img"
+                  />
+                </div>
+                <div class="product-gallery__thumbnail">
+                  <img
+                    src="./public/img/product-grid/white-sneaker/white-4.webp"
+                    alt="thumbnail 4"
+                    class="product-gallery__thumbnail-img"
+                  />
+                </div>
+                <div class="product-gallery__thumbnail">
+                  <img
+                    src="./public/img/product-grid/white-sneaker/white-5.webp"
+                    alt="thumbnail 5"
+                    class="product-gallery__thumbnail-img"
+                  />
+                </div>
+              </div>
+            </article>
+            <article class="product-detail">
+              <div class="product-detail__header">
+                <h1 class="product-detail__title">Nike Air Max Plus</h1>
+
+                <p class="product-detail__price">$280.00</p>
+              </div>
+
+              <div class="product-detail__images">
+                <button class="product-detail__image-btn" id="white-sneaker">
+                  <img
+                    src="./public/img/product-grid/white-sneaker/white-1.webp"
+                    alt="White variant"
+                    class="product-detail__image"
+                  />
+                </button>
+                <button class="product-detail__image-btn" id="black-sneaker">
+                  <img
+                    src="./public/img/product-grid/black-sneaker/black-1.webp"
+                    alt="Black variant"
+                    class="product-detail__image"
+                  />
+                </button>
+                <button
+                  class="product-detail__image-btn product-detail__image-btn--active"
+                  id="purple-sneaker"
+                >
+                  <img
+                    src="./public/img/product-grid/purple-sneaker/purple-1.webp"
+                    alt="Pink variant"
+                    class="product-detail__image"
+                  />
+                </button>
+              </div>
+
+              <div class="product-detail__sizes">
+                <h3 class="product-detail__size-title">Select Size</h3>
+                <div class="product-detail__sizes-container">
+                  <label class="product-detail__size">
+                    <input
+                      type="radio"
+                      name="size"
+                      value="UK 5.5"
+                      class="product-detail__radio"
+                    />
+                    UK 5.5
+                  </label>
+                  <label class="product-detail__size">
+                    <input
+                      type="radio"
+                      name="size"
+                      value="UK 6 (EU 39)"
+                      checked
+                      class="product-detail__radio"
+                    />
+                    UK 6 (EU 39)
+                  </label>
+                  <label class="product-detail__size">
+                    <input
+                      type="radio"
+                      name="size"
+                      value="UK 6 (EU 40)"
+                      class="product-detail__radio"
+                    />
+                    UK 6 (EU 40)
+                  </label>
+                  <label class="product-detail__size">
+                    <input
+                      type="radio"
+                      name="size"
+                      value="UK 6.5"
+                      class="product-detail__radio"
+                    />
+                    UK 6.5
+                  </label>
+                  <label class="product-detail__size">
+                    <input
+                      type="radio"
+                      name="size"
+                      value="UK 7"
+                      class="product-detail__radio"
+                    />
+                    UK 7
+                  </label>
+                  <label class="product-detail__size">
+                    <input
+                      type="radio"
+                      name="size"
+                      value="UK 7.5"
+                      class="product-detail__radio"
+                    />
+                    UK 7.5
+                  </label>
+                </div>
+              </div>
+
+              <button class="product-detail__add-to-cart">Add To Bag</button>
+
+              <p class="product-detail__description">
+                Let your attitude have the edge in your Nike Air Max Plus, a Tuned Air
+                experience that offers premium stability and unbelievable cushioning.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__section">
+          <h4 class="footer__title">Resources</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Find a Store</a></li>
+            <li><a href="#" class="footer__link">Nike Journal</a></li>
+            <li><a href="#" class="footer__link">Become a Member</a></li>
+            <li><a href="#" class="footer__link">Feedback</a></li>
+            <li><a href="#" class="footer__link">Promo Codes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__section">
+          <h4 class="footer__title">Help</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Get Help</a></li>
+            <li><a href="#" class="footer__link">Order Status</a></li>
+            <li><a href="#" class="footer__link">Shipping and Delivery</a></li>
+            <li><a href="#" class="footer__link">Returns</a></li>
+            <li><a href="#" class="footer__link">Payment Options</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__section">
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">About Nike</a></li>
+            <li><a href="#" class="footer__link">News</a></li>
+            <li><a href="#" class="footer__link">Careers</a></li>
+            <li><a href="#" class="footer__link">Investors</a></li>
+            <li><a href="#" class="footer__link">Sustainability</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__section">
+          <h4 class="footer__title">Menu</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">New & Featured</a></li>
+            <li><a href="#" class="footer__link">Men</a></li>
+            <li><a href="#" class="footer__link">Women</a></li>
+            <li><a href="#" class="footer__link">Kids</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__section">
+          <p>© 2025 Stellar Soft</p>
+          <a href="#" class="footer__link">Terms of Use</a>
+          <a href="#" class="footer__link">Privacy & Cookie Policy</a>
+          <a href="#" class="footer__link">Privacy & Cookie Setting</a>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>
