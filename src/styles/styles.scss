@@ -12,7 +12,7 @@
   }
 }
 
-.container {
+.body__container {
   min-width: 375px;
   max-width: 1440px;
 }
@@ -701,38 +701,238 @@
   }
 }
 
-.footer {
-  &__section {
-    margin-bottom: 2rem;
+.contact-form {
+  @include mobileInlinePadding;
+  @include flex-center;
+  padding-block: 60px;
+  width: 100%;
+  background-color: $light-gray;
 
-    &:last-child {
-      margin-bottom: 0;
-      text-align: center;
-      font-size: 0.85rem;
-      margin-top: 1rem;
-      padding-top: 1rem;
+  @include onDesktop {
+    padding-block: 80px;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 32px;
+
+    @include onTablet {
+      gap: 48px;
     }
   }
 
   &__title {
-    font-size: 1.1rem;
-    margin-bottom: 1rem;
-    font-weight: 600;
+    @include fontH2Mobile;
+
+    text-align: center;
+
+    @include onTablet {
+      @include fontH2Desktop;
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    max-width: 536px;
+    width: 100%;
+
+    gap: 24px;
+
+    @include onDesktop {
+      max-width: 872px;
+    }
+  }
+
+  &__row {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @include onDesktop {
+      flex-direction: row;
+    }
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+
+  &__label {
+    @include fontBodyTextLarge;
+  }
+
+  &__input {
+    @include fontBodyTextLarge;
+    @include flex-center;
+
+    height: 56px;
+    padding-inline: 16px;
+    border: 1px solid $medium-gray;
+    border-radius: 8px;
+    background-color: $white;
+
+    &::placeholder {
+      @include fontBodyTextLarge--gray;
+    }
+  }
+
+  &__textarea {
+    @include fontBodyTextLarge;
+    @include flex-center;
+    height: 152px;
+
+    background-color: $white;
+
+    padding: 16px;
+    outline: none;
+    resize: none;
+
+    border: 1px solid $medium-gray;
+    border-radius: 8px;
+
+    &::placeholder {
+      @include fontBodyTextLarge--gray;
+    }
+  }
+
+  &__submit {
+    @include flex-center;
+    @include fontBodyTextLarge;
+    color: $white;
+
+    align-self: center;
+    background-color: $black;
+    border-radius: 8px;
+
+    width: 121px;
+    height: 56px;
+
+    @include onDesktop {
+      &:hover {
+        transform: scale(1.01);
+      }
+    }
+  }
+}
+
+.footer {
+  @include flex-center;
+  @include mobileInlinePadding;
+  padding-block: 60px 24px;
+
+  @include onDesktop {
+    @include desktopInlinePadding;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    flex-wrap: wrap;
+
+    @include onDesktop {
+      flex-direction: row;
+      max-width: 1320px;
+    }
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    padding-block: 16px;
+    cursor: pointer;
+    position: relative;
+
+    border-top: 1px solid #ccc;
+
+    &:last-child {
+      border-bottom: 1px solid #ccc;
+      cursor: default;
+    }
+
+    @include onDesktop {
+      width: 312px;
+      border: none;
+    }
+  }
+
+  &__title {
+    @include fontBodyTextLarge;
+    justify-self: center;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__chevron {
+    width: 16px;
+    height: 16px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: transform 0.3s ease;
+
+    background-image: url('../../public/img/footer/shevron.svg');
+
+    .footer__section.active & {
+      transform: rotate(180deg);
+      background-image: url('../../public/img/footer/shevron.svg');
+    }
+
+    @include onDesktop {
+      display: none;
+    }
   }
 
   &__links {
-    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    max-height: 0;
+    overflow: hidden;
+
+    @include onDesktop {
+      display: block;
+      max-height: none;
+      overflow: visible;
+      margin-top: 16px;
+    }
   }
 
   &__link {
-    text-decoration: none;
-    display: block;
-    padding: 0.25rem 0;
-    font-size: 0.9rem;
-    transition: color 0.2s ease;
+    @include fontBodyTextLarge--gray;
+  }
 
-    &:hover {
-      text-decoration: underline;
+  &__copyright {
+    @include fontBodyTextLarge--gray;
+  }
+
+  @media (max-width: 1280px) {
+    &__section.active {
+      & .footer__links {
+        margin-top: 16px;
+        max-height: 1000px;
+      }
+    }
+  }
+
+  &__last-section {
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    @include onDesktop {
+      flex-direction: row;
+      gap: 32px;
     }
   }
 }
