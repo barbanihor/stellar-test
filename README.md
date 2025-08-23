@@ -56,7 +56,7 @@ Sass й так дозволяє групувати блоки стилів, ос
 ### Клонуємо репозиторій та переходимо у папку проєкту
 ```bash
 git clone https://github.com/barbanihor/stellar-test.git
-cd project-name
+cd stellar-test
 
 Встановлюємо залежності
 npm install
