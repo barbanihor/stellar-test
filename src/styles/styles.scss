@@ -847,7 +847,6 @@
     display: flex;
     flex-direction: column;
     padding-block: 16px;
-    cursor: pointer;
     position: relative;
 
     border-top: 1px solid #ccc;
@@ -933,6 +932,128 @@
     @include onDesktop {
       flex-direction: row;
       gap: 32px;
+    }
+  }
+}
+
+.popup {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  z-index: 9999;
+  padding-inline: 16px;
+
+  &.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  &__content {
+    display: flex;
+    background: #fff;
+    border-radius: 12px;
+    min-width: 359px;
+    width: 100%;
+    max-width: 519px;
+    height: 488px;
+    position: relative;
+    text-align: center;
+
+    @include onDesktop {
+      max-width: 872px;
+      height: 536px;
+    }
+  }
+
+  &__close {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+
+    @include onDesktop {
+      right: 16px;
+    }
+  }
+
+  &__discount {
+    display: flex;
+    flex-direction: column;
+    padding: 60px 24px;
+
+    @include onDesktop {
+      width: 519px;
+      padding: 60px;
+    }
+  }
+
+  &__title {
+    @include fontH1Mobile--black;
+    text-align: start;
+    text-transform: uppercase;
+
+    @include onDesktop {
+      @include fontH1Desktop--black;
+    }
+  }
+
+  &__description {
+    @include fontBodyTextLarge;
+    margin-top: 16px;
+    text-align: start;
+  }
+
+  &__form {
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__form-label {
+    text-align: start;
+  }
+
+  &__input {
+    padding: 16px;
+    border: 1px solid $light-gray;
+    border-radius: 8px;
+  }
+
+  &__button {
+    @include flex-center;
+    margin-top: 16px;
+    width: 100%;
+    height: 56px;
+
+    background: $black;
+    color: $white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  &__visual {
+    display: none;
+    width: 353px;
+    height: 100%;
+    background-image: url('../../public/img/popup/popup-visual.webp');
+    background-position: center;
+    background-size: cover;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+
+    @include onDesktop {
+      display: block;
     }
   }
 }

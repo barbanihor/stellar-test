@@ -16,6 +16,14 @@
   @include font($fw-700, $fs-30, $lh-36, $white);
 }
 
+@mixin fontH1Desktop--black {
+  @include font($fw-700, $fs-48, $lh-48, $black);
+}
+
+@mixin fontH1Mobile--black {
+  @include font($fw-700, $fs-30, $lh-36, $black);
+}
+
 @mixin fontH2Desktop {
   @include font($fw-400, $fs-30, $lh-36);
 }

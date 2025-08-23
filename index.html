@@ -469,6 +469,33 @@
           </div>
         </div>
       </footer>
+
+      <div class="popup" id="popup">
+        <div class="popup__content">
+          <button class="popup__close" id="popupClose">
+            <img src="./public/img/popup/close.svg" alt="" />
+          </button>
+          <div class="popup__discount">
+            <h2 class="popup__title">Here’s $10 Off Your First Order!</h2>
+            <p class="popup__description">
+              Join our newsletter and get a $10 discount code sent straight to your inbox.
+              New customers only.
+            </p>
+            <form class="popup__form" id="popupForm">
+              <label class="popup__form-label" for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+                class="popup__input"
+              />
+              <button type="submit" class="popup__button">Subscribe</button>
+            </form>
+          </div>
+          <div class="popup__visual"></div>
+        </div>
+      </div>
     </div>
     <script type="module" src="./src/js/main.js"></script>
   </body>
