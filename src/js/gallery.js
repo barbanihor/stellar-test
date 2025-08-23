@@ -14,7 +14,7 @@ export const initGallery = () => {
       thumbDiv.classList.add('product-gallery__thumbnail');
 
       const img = document.createElement('img');
-      img.src = `./public/img/product-grid/${folder}/${folder.split('-')[0]}-${i}.webp`;
+      img.src = `/img/product-grid/${folder}/${folder.split('-')[0]}-${i}.webp`;
       img.alt = `thumbnail ${i}`;
       img.classList.add('product-gallery__thumbnail-img');
 
@@ -41,9 +41,7 @@ export const initGallery = () => {
       button.classList.add('product-detail__image-btn--active');
 
       const folder = button.id;
-      mainImage.src = `./public/img/product-grid/${folder}/${
-        folder.split('-')[0]
-      }-1.webp`;
+      mainImage.src = `/img/product-grid/${folder}/${folder.split('-')[0]}-1.webp`;
       loadThumbnails(folder);
     });
   });
