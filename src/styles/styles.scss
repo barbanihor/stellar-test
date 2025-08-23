@@ -169,7 +169,12 @@
     transition: transform 0.1s ease-in-out;
 
     &:hover {
-      transform: translateY(-1px) scale(1.02);
+      transform: scale(1.01);
+    }
+
+    &:active {
+      background-color: $medium-gray;
+      transform: scale(0.99);
     }
   }
 }
@@ -700,6 +705,11 @@
     border-radius: 8px;
     transition: transform 0.1s ease-in-out;
 
+    &:active {
+      background-color: $dark-gray;
+      transform: scale(0.99);
+    }
+
     @media screen and (min-device-width: 1280px) and (max-device-width: 1434px) {
       width: 400px;
     }
@@ -821,6 +831,11 @@
     border-radius: 8px;
     width: 121px;
     height: 56px;
+
+    &:active {
+      background-color: $dark-gray;
+      transform: scale(0.99);
+    }
 
     @include onDesktop {
       &:hover {
@@ -1043,6 +1058,11 @@
     border: none;
     border-radius: 8px;
     cursor: pointer;
+
+    &:active {
+      background-color: $dark-gray;
+      transform: scale(0.99);
+    }
   }
 
   &__visual {
