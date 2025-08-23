@@ -2,19 +2,11 @@
 @use '../styles/mixins' as *;
 @use '../styles/globals' as *;
 
-.main {
-  display: flex;
-  flex-direction: column;
-  gap: 60px;
-
-  @include onTablet {
-    gap: 80px;
+.body {
+  &__container {
+    min-width: 375px;
+    max-width: 1440px;
   }
-}
-
-.body__container {
-  min-width: 375px;
-  max-width: 1440px;
 }
 
 .header {
@@ -102,6 +94,16 @@
   }
 }
 
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+
+  @include onTablet {
+    gap: 80px;
+  }
+}
+
 .hero {
   position: relative;
 
@@ -117,6 +119,10 @@
 
     @include onMobile {
       width: 343px;
+    }
+
+    @include onTablet {
+      width: 600px;
     }
 
     @include onDesktop {
@@ -254,6 +260,8 @@
 }
 
 .featured-collection {
+  position: relative;
+
   @include flex-center;
   flex-direction: column;
 
@@ -277,6 +285,24 @@
     @include onDesktop {
       @include flex-center;
       overflow-x: initial;
+    }
+  }
+
+  &__nav-arrow {
+    display: none;
+
+    position: absolute;
+    top: 50%;
+    right: 25px;
+    transform: translate(-50%, -50%);
+
+    @include onTablet {
+      display: block;
+      right: 0;
+    }
+
+    @include onDesktop {
+      right: 25px;
     }
   }
 }
@@ -638,6 +664,10 @@
     flex-wrap: wrap;
     min-width: 345px;
     gap: 8px;
+
+    @media screen and (min-device-width: 1280px) and (max-device-width: 1434px) {
+      justify-content: start;
+    }
   }
 
   &__size {
@@ -687,6 +717,10 @@
     border-radius: 8px;
 
     transition: transform 0.1s ease-in-out;
+
+    @media screen and (min-device-width: 1280px) and (max-device-width: 1434px) {
+      width: 400px;
+    }
 
     @include onDesktop {
       &:hover {
